@@ -1,0 +1,58 @@
+.btn-export{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #2563eb 0%, #06b6d4 100%);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(37,99,235,0.12);
+  transition: transform .12s ease, box-shadow .12s ease, opacity .12s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn-export__icon{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.12);
+  padding: 6px;
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 1;
+}
+
+@media (max-width:640px){
+  .btn-export{
+    width:100%;
+    justify-content:center;
+    padding:12px;
+  }
+}
+
+.btn-export:hover,
+.btn-export:focus{
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(37,99,235,0.18);
+  opacity: 0.98;
+  outline: none;
+}
+
+.btn-export:active{
+  transform: translateY(-1px) scale(.997);
+  box-shadow: 0 8px 18px rgba(37,99,235,0.12);
+}
+
+.btn-export:focus-visible{
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.12);
+  border-radius: 12px;
+}
+
+.btn-export--ghost{
+  background: transparent;
+  border: 1px solid rgba(37,99,235,0.12);
+  color: #2563eb;
+  box-shadow: none;
+}

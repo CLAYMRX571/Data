@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Excel</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<a href="{% url 'excel' %}" class="btn-export" role="button" aria-label="Barcha ma'lumotlarni Excelga yozish">
+  <span class="btn-export__icon" aria-hidden="true">📥</span>
+  <span class="btn-export__text">Barchasini Excelga yozish</span>
+</a>
+
+</body>
+</html>
